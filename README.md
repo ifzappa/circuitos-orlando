@@ -36,6 +36,7 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 - Baños, lockers y primeros auxilios: OpenStreetMap. Los lockers de Universal están ubicados junto a su juego, de forma aproximada.
 - Agua: bebederos de OpenStreetMap y, en Universal, mostradores que dan agua con hielo. Fotos: selección de guías (entre ellas, la del blog oficial de Universal), con ubicación aproximada.
 - **Rutas:** solo se guardan enlaces de Google Maps, Apple Maps y Waze. Sí van en el archivo exportado.
+- **Itinerario:** planilla de días por horas para cualquier viaje. Se guarda en el navegador y va en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
