@@ -245,7 +245,7 @@ const calculo=({h,t,p,f,min,mg})=>{const P=[],N=[],own=propio(h,p);
  P.push(['Control de bolsos y molinetes',15]);if(+mg)P.push(['Margen extra',+mg]);return{P,N,t,total:P.reduce((a,x)=>a+x[1],0)}};
 const sal=()=>{const f=$('sf').value,p=$('sp').value,h=$('sh').value,own=h?propio(h,p):null;
  $('sm').hidden=h!=='otro';const T=$('st'),q=[...(own?[['h','Transporte del hotel (gratis)']]:[]),['u','Uber o taxi'],['a','Auto propio o alquilado']],v=T.dataset.pref||'h';T.innerHTML=q.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');T.value=q.some(x=>x[0]===v)?v:'u';
- const H=HOR[p][f];$('sch').innerHTML=H?`<span>${PK[p]} abre de ${H[0]} a ${H[1]}</span>${H[2]?`<button data-h="${H[2]}">Entrada anticipada ${H[2]}</button>`:''}<button data-h="${H[0]}">Apertura ${H[0]}</button>`:`<span>${p==='vb'&&f<'2027-04-01'?'Volcano Bay está cerrado por temporada.':'Sin horario publicado para esa fecha.'}</span>`;
+ const H=HOR[p][f];$('sch').innerHTML=H?`<span>${PK[p]} abre de ${H[0]} a ${H[1]}</span>${H[2]?`<button data-h="${H[2]}">Entrada anticipada ${H[2]}</button>`:`<span>· Sin entrada anticipada ese día${p==='us'&&HOR.ia[f]?.[2]?` (Islands of Adventure sí, a las ${HOR.ia[f][2]})`:''}</span>`}<button data-h="${H[0]}">Apertura ${H[0]}</button>`:`<span>${p==='vb'&&f<'2027-04-01'?'Volcano Bay está cerrado por temporada.':'Sin horario publicado para esa fecha.'}</span>`;
  const o={h,t:T.value,p,f,min:$('sn').value,mg:$('sg').value};S.sal={h,t:v,mg:o.mg,min:o.min};save();
  if(!h){$('sr').innerHTML='<p class="mu">Elige tu hotel para ver a qué hora salir.</p>';return}
  const a=$('sa').value;if(!a||h==='otro'&&!(+o.min>0)){$('sr').innerHTML=`<p class="mu">${a?'Pongan cuántos minutos hay en auto hasta el parque.':'Pongan a qué hora quieren llegar.'}</p>`;return}
