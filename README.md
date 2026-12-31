@@ -34,6 +34,8 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 - **Avisos:** los cierres tempranos salen de los horarios publicados y el clima, del [Servicio Meteorológico de EE. UU.](https://www.weather.gov). Las obras y el teleférico son una lista escrita a mano (`CIERRES` en `index.html`, con su fecha de revisión en `REV`).
 - **Hora de salida:** son promedios estimados. Los viajes en auto se calcularon con [OSRM](https://project-osrm.org) más un 30 % por tránsito; los del transporte de los hoteles, con guías de viaje.
 - Baños, lockers y primeros auxilios: OpenStreetMap. Los lockers de Universal están ubicados junto a su juego, de forma aproximada.
+- Agua: bebederos de OpenStreetMap y, en Universal, mostradores que dan agua con hielo. Fotos: selección de guías (entre ellas, la del blog oficial de Universal), con ubicación aproximada.
+- **Rutas:** solo se guardan enlaces de Google Maps, Apple Maps y Waze. Sí van en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
