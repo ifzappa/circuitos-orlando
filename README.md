@@ -28,6 +28,7 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 
 - Tus circuitos se guardan solo en tu navegador. La versión web y la instalada no los comparten.
 - Las esperas en vivo vienen de [ThemeParks.wiki](https://themeparks.wiki) y necesitan internet. Sin conexión se ven los últimos datos guardados en la app.
+- Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
 Proyecto personal, sin relación con Disney ni Universal.

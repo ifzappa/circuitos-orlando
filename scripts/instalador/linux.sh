@@ -19,6 +19,7 @@ fi
 
 echo "Instalando Circuitos Orlando…"
 mkdir -p "$programa" "$bin" "$share/applications" "$iconos"
+rm -rf "$programa/img"
 linea="$(awk '/^__PAQUETE__$/ { print NR + 1; exit }' "$0")"
 tail -n "+$linea" "$0" | tar -xz -C "$programa"
 cp "$programa/icon-512.png" "$iconos/circuitos-orlando.png"
@@ -30,6 +31,7 @@ $marca
 set -euo pipefail
 programa="$programa"
 if [ "\${1:-abrir}" = "desinstalar" ]; then
+  rm -rf "\$programa/img"
   rm -f "\$programa/index.html" "\$programa/icon-512.png" "$share/applications/circuitos-orlando.desktop" "$iconos/circuitos-orlando.png" "$bin/circuitos-orlando"
   rmdir "\$programa" 2>/dev/null || true
   echo "Circuitos Orlando desinstalado."

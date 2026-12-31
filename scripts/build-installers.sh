@@ -9,12 +9,12 @@ command -v "$nsis" >/dev/null || { echo "Falta NSIS (Ubuntu: sudo apt install ns
 work="$(mktemp -d)"; trap 'rm -rf "$work"' EXIT
 mkdir -p dist "$work/app"
 base="dist/circuitos-orlando-$version"
-cp index.html "$work/app/"
+cp -r index.html img "$work/app/"
 rsvg-convert -w 512 -h 512 branding/icon.svg -o "$work/app/icon-512.png"
 for t in 16 24 32 48 64 256; do rsvg-convert -w $t -h $t branding/icon.svg -o "$work/$t.png"; done
 magick "$work"/{16,24,32,48,64,256}.png "$work/app.ico"
 
-tar -czf "$work/p.tgz" --owner=0 --group=0 -C "$work/app" index.html icon-512.png
+tar -czf "$work/p.tgz" --owner=0 --group=0 -C "$work/app" index.html icon-512.png img
 cat scripts/instalador/linux.sh "$work/p.tgz" > "$base-linux-x64.sh"
 chmod 755 "$base-linux-x64.sh"
 
