@@ -109,7 +109,7 @@ main[data-t=l] #map,main[data-t=o] #map{visibility:hidden}
 </main>
 <dialog id="dav" aria-labelledby="dat"><button class="cx" aria-label="Cerrar">×</button><h2 id="dat" tabindex="-1" autofocus>Avisos para el viaje</h2><div class="f2"><label>Desde<input id="va" type="date"></label><label>Hasta<input id="vb" type="date"></label></div><div id="avl" aria-live="polite"></div></dialog>
 <dialog id="dsa" aria-labelledby="dst"><button class="cx" aria-label="Cerrar">×</button><h2 id="dst" tabindex="-1" autofocus>¿A qué hora salimos?</h2><div class="f2">
-<label class="all">Salimos desde<select id="sh"></select></label><label class="all" id="sm" hidden>Minutos en auto hasta el parque<input id="sn" type="number" inputmode="numeric" min="1" max="300"></label>
+<label class="all">Nuestro hotel<select id="sh"></select></label><label class="all" id="sm" hidden>Minutos en auto hasta el parque<input id="sn" type="number" inputmode="numeric" min="1" max="300"></label>
 <label>Parque<select id="sp"></select></label><label>Día<input id="sf" type="date"></label><label>Queremos llegar a las<input id="sa" type="time"></label><label>Margen extra<select id="sg"><option value="0">Ninguno</option><option value="10" selected>10 min</option><option value="20">20 min</option><option value="30">30 min</option></select></label>
 <label class="all">Cómo vamos<select id="st"></select></label><div id="sch" class="all"></div></div><div id="sr" aria-live="polite"></div></dialog>
 <script>
@@ -219,12 +219,14 @@ const HOTEL={Disney:{
 aoa:['Art of Animation',B(30),K(15),K(15),B(30)],pop:['Pop Century',B(30),K(15),K(15),B(30)],cbr:['Caribbean Beach',B(30),K(10),K(10),B(30)],riv:['Riviera',B(25),K(10),K(15),B(25)],
 asmo:['All-Star Movies',B(25),B(20),B(20),B(20)],asmu:['All-Star Music',B(25),B(20),B(20),B(20)],assp:['All-Star Sports',B(25),B(20),B(20),B(20)],csr:['Coronado Springs',B(20),B(15),B(15),B(15)],
 pofq:['Port Orleans French Quarter',B(30),B(15),B(15),B(30)],por:['Port Orleans Riverside',B(30),B(15),B(15),B(30)],okw:['Old Key West',B(25),B(20),B(25),B(30)],ssr:['Saratoga Springs',B(25),B(20),B(25),B(30)],
-akl:['Animal Kingdom Lodge',B(30),B(25),B(25),B(10)],bwi:['BoardWalk',B(25),W(10),['Barco',15,10],B(25)],yc:['Yacht Club',B(25),W(10),['Barco',15,10],B(25)],bc:['Beach Club',B(25),W(10),['Barco',15,10],B(25)],swan:['Swan, Dolphin y Swan Reserve',B(25),W(15),['Barco',15,10],B(25)],
-cont:['Contemporary y Bay Lake Tower',W(15),['Monorriel con cambio',15,20],B(25),B(25)],gf:['Grand Floridian',['Monorriel',10,5],['Monorriel con cambio',15,20],B(25),B(30)],poly:['Polynesian',['Monorriel',10,10],['Monorriel con cambio',15,25],B(25),B(30)],wl:['Wilderness Lodge',['Barco',15,20],B(15),B(25),B(30)],fw:['Fort Wilderness',['Barco',15,20],B(15),B(25),B(30)]},
+akl:['Animal Kingdom Lodge (Jambo House)',B(30),B(25),B(25),B(10)],kid:['Animal Kingdom Villas (Kidani Village)',B(30),B(25),B(25),B(10)],bwi:['BoardWalk',B(25),W(10),['Barco',15,10],B(25)],yc:['Yacht Club',B(25),W(10),['Barco',15,10],B(25)],bc:['Beach Club',B(25),W(10),['Barco',15,10],B(25)],swan:['Swan',B(25),W(15),['Barco',15,10],B(25)],dol:['Dolphin',B(25),W(15),['Barco',15,10],B(25)],swr:['Swan Reserve',B(25),W(15),['Barco',15,10],B(25)],
+cont:['Contemporary',W(15),['Monorriel con cambio',15,20],B(25),B(25)],blt:['Bay Lake Tower',W(15),['Monorriel con cambio',15,20],B(25),B(25)],gf:['Grand Floridian',['Monorriel',10,5],['Monorriel con cambio',15,20],B(25),B(30)],poly:['Polynesian',['Monorriel',10,10],['Monorriel con cambio',15,25],B(25),B(30)],wl:['Wilderness Lodge',['Barco',15,20],B(15),B(25),B(30)],fw:['Fort Wilderness',['Barco',15,20],B(15),B(25),B(30)]},
 Universal:{
-pbh:['Portofino Bay',['Barco',10,15],BU(20),BU(20)],hrh:['Hard Rock Hotel',W(10),BU(20),BU(20)],rpr:['Royal Pacific',W(15),BU(20),W(10)],sf:['Sapphire Falls',['Barco',10,15],BU(20),W(15)],av:['Aventura',BU(15),BU(15),W(15)],cb:['Cabana Bay',BU(15),BU(15),W(10)],es:['Endless Summer (Surfside y Dockside)',BU(15),BU(15),BU(15)],
+pbh:['Portofino Bay',['Barco',10,15],BU(20),BU(20)],hrh:['Hard Rock Hotel',W(10),BU(20),BU(20)],rpr:['Royal Pacific',W(15),BU(20),W(10)],sf:['Sapphire Falls',['Barco',10,15],BU(20),W(15)],av:['Aventura',BU(15),BU(15),W(15)],cb:['Cabana Bay',BU(15),BU(15),W(10)],es:['Endless Summer: Surfside Inn',BU(15),BU(15),BU(15)],dock:['Endless Summer: Dockside Inn',BU(15),BU(15),BU(15)],
 helios:['Helios Grand',BU(10),W(5),BU(10)],stella:['Stella Nova',BU(10),W(10),BU(10)],terra:['Terra Luna',BU(10),BU(10,10),BU(10)]},
 'Otra zona':{lbv:['Lake Buena Vista / Disney Springs'],bonnet:['Bonnet Creek'],idn:['International Drive, norte'],ids:['International Drive, sur (centro de convenciones)'],k192:['Kissimmee, zona US-192'],kiss:['Kissimmee, centro'],champ:['ChampionsGate'],apt:['Aeropuerto de Orlando'],otro:['Otro: pongo yo los minutos']}};
+for(const[a,b]of[['kid','akl'],['dol','swan'],['swr','swan'],['blt','cont'],['dock','es']])MANEJO[a]=MANEJO[b];
+const MENU={'Disney · Económicos':'pop aoa asmo asmu assp','Disney · Moderados':'cbr csr pofq por fw','Disney · Deluxe y villas':'akl kid bc yc bwi cont blt gf poly wl riv okw ssr','En Disney · Swan y Dolphin':'swan dol swr','Universal · Económicos':'es dock stella terra','Universal · Intermedios':'cb av','Universal · Superiores y premium':'sf rpr hrh pbh helios','No me quedo en Disney ni Universal':'lbv bonnet idn ids k192 kiss champ apt otro'};
 const DEST={mk:0,ep:1,hs:2,ak:3,us:4,ia:4,eu:5,vb:6},grupo=h=>Object.keys(HOTEL).find(g=>HOTEL[g][h]);
 const propio=(h,p)=>{const g=grupo(h),r=HOTEL[g][h];return g==='Disney'&&!UNI.includes(p)?r[1+DEST[p]]:g==='Universal'&&UNI.includes(p)?r[DEST[p]-3]:null};
 const cinco=m=>Math.ceil(m/5)*5;
@@ -235,10 +237,11 @@ const calculo=({h,t,p,f,min,mg})=>{const P=[],N=[],own=propio(h,p);
  else{const m=h==='otro'?+min||0:cinco(MANEJO[h][DEST[p]]*1.3);P.push(t==='u'?['Pedir el Uber o taxi',10]:['Buscar el auto',5]);P.push(['Manejo, con algo de tránsito',m]);
   P.push(t==='u'?(p==='mk'?['Monorriel o ferry hasta la puerta',20]:['Caminar hasta la puerta',UNI.includes(p)&&p!=='eu'?10:5]):(p==='mk'?['Estacionar y tomar monorriel o ferry',30]:['Estacionar y caminar hasta la puerta',DEST[p]===4?20:15]))}
  P.push(['Control de bolsos y molinetes',15]);if(+mg)P.push(['Margen extra',+mg]);return{P,N,t,total:P.reduce((a,x)=>a+x[1],0)}};
-const sal=()=>{const f=$('sf').value,p=$('sp').value,h=$('sh').value,own=propio(h,p);
+const sal=()=>{const f=$('sf').value,p=$('sp').value,h=$('sh').value,own=h?propio(h,p):null;
  $('sm').hidden=h!=='otro';const T=$('st'),q=[...(own?[['h','Transporte del hotel (gratis)']]:[]),['u','Uber o taxi'],['a','Auto propio o alquilado']],v=T.dataset.pref||'h';T.innerHTML=q.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');T.value=q.some(x=>x[0]===v)?v:'u';
  const H=HOR[p][f];$('sch').innerHTML=H?`<span>${PK[p]} abre de ${H[0]} a ${H[1]}</span>${H[2]?`<button data-h="${H[2]}">Entrada anticipada ${H[2]}</button>`:''}<button data-h="${H[0]}">Apertura ${H[0]}</button>`:`<span>${p==='vb'&&f<'2027-04-01'?'Volcano Bay está cerrado por temporada.':'Sin horario publicado para esa fecha.'}</span>`;
  const o={h,t:T.value,p,f,min:$('sn').value,mg:$('sg').value};S.sal={h,t:v,mg:o.mg,min:o.min};save();
+ if(!h){$('sr').innerHTML='<p class="mu">Elige tu hotel para ver a qué hora salir.</p>';return}
  const a=$('sa').value;if(!a||h==='otro'&&!(+o.min>0)){$('sr').innerHTML=`<p class="mu">${a?'Pongan cuántos minutos hay en auto hasta el parque.':'Pongan a qué hora quieren llegar.'}</p>`;return}
  const{P,N,t,total}=calculo(o),s=mn(a)-total;
  if(H){const ab=mn(H[2]||H[0]);if(mn(a)<ab)N.push(`A esa hora el parque todavía no abrió (${H[2]?'entrada anticipada '+H[2]+', ':''}apertura ${H[0]}).`);const ci=cierre(H);if(mn(a)>=ci)N.push('A esa hora el parque ya cerró.');
@@ -320,7 +323,7 @@ V.addEventListener('pointercancel',e=>pts.delete(e.pointerId));
 V.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.0015),...xy(e.clientX,e.clientY))},{passive:false});
 park(S.park);
 $('sp').innerHTML=Object.entries(PK).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-$('sh').innerHTML=Object.entries(HOTEL).map(([g,o])=>`<optgroup label="${g==='Otra zona'?g:'Hoteles de '+g}">${Object.entries(o).map(([k,r])=>`<option value="${k}">${r[0]}</option>`).join('')}</optgroup>`).join('');
+$('sh').innerHTML='<option value="">Elige tu hotel</option>'+Object.entries(MENU).map(([g,o])=>`<optgroup label="${g}">${o.split(' ').map(k=>`<option value="${k}">${HOTEL[grupo(k)][k][0]}</option>`).join('')}</optgroup>`).join('');
 if(S.sal&&grupo(S.sal.h)){$('sh').value=S.sal.h;$('st').dataset.pref=S.sal.t;$('sg').value=S.sal.mg;$('sn').value=S.sal.min||''}
 $('st').onchange=()=>{$('st').dataset.pref=$('st').value;sal()};
 for(const i of['sh','sp','sg','sa'])$(i).onchange=sal;$('sn').oninput=sal;$('sf').onchange=()=>{sal();if($('sf').value)horarios($('sf').value,$('sf').value).then(sal)};
