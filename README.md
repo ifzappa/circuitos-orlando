@@ -27,7 +27,10 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 ## Datos
 
 - Tus circuitos se guardan solo en tu navegador. La versión web y la instalada no los comparten.
-- Las esperas en vivo vienen de [ThemeParks.wiki](https://themeparks.wiki) y necesitan internet. Sin conexión se ven los últimos datos guardados en la app.
+- Las esperas en vivo y los horarios de los parques vienen de [ThemeParks.wiki](https://themeparks.wiki) y necesitan internet. Sin conexión se ven los últimos datos guardados en la app.
+- **Avisos:** los cierres tempranos salen de los horarios publicados y el clima, del [Servicio Meteorológico de EE. UU.](https://www.weather.gov). Las obras y el teleférico son una lista escrita a mano (`CIERRES` en `index.html`, con su fecha de revisión en `REV`).
+- **Hora de salida:** son promedios estimados. Los viajes en auto se calcularon con [OSRM](https://project-osrm.org) más un 30 % por tránsito; los del transporte de los hoteles, con guías de viaje.
+- Baños, lockers y primeros auxilios: OpenStreetMap. Los lockers de Universal están ubicados junto a su juego, de forma aproximada.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
