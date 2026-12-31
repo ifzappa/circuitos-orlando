@@ -4,6 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 version="$(cat VERSION)"
+grep -A1 '^const NOVEDADES=' index.html | grep -qF "['$version'," || { echo "La primera entrada de NOVEDADES en index.html no es la $version" >&2; exit 1; }
 nsis="${MAKENSIS:-makensis}"
 command -v "$nsis" >/dev/null || { echo "Falta NSIS (Ubuntu: sudo apt install nsis · Arch/Omarchy: yay -S nsis)" >&2; exit 1; }
 work="$(mktemp -d)"; trap 'rm -rf "$work"' EXIT

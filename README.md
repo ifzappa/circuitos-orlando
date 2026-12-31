@@ -39,9 +39,13 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
+## Apoyar
+
+[Cafecito](https://cafecito.app/iezappa) (Argentina) · [Patreon](https://www.patreon.com/cw/iezappa) (resto del mundo)
+
 Proyecto personal, sin relación con Disney ni Universal.
 
 ## Armar los instaladores
 
-`bash scripts/build-installers.sh` (necesita NSIS, ImageMagick y `rsvg-convert`). La versión sale de `VERSION`.
+`bash scripts/build-installers.sh` (necesita NSIS, ImageMagick y `rsvg-convert`). La versión sale de `VERSION`. Al publicar una versión, sube `VERSION` y agrega su entrada al principio de `NOVEDADES` en `index.html`: con eso la app avisa que hay una actualización y muestra los cambios.
 GitHub Pages publica `index.html` desde la rama `main`.
