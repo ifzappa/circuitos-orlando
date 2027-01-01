@@ -1,0 +1,34 @@
+# Junta los RSS de promociones cada 6 horas y los deja en la rama «datos», que lee la app.
+name: Promociones
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/promos.py, .github/workflows/promos.yml]
+concurrency: promos
+permissions:
+  contents: write
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+      - name: Juntar los RSS
+        run: |
+          mkdir salida
+          git fetch -q --depth 1 origin datos && git show FETCH_HEAD:promos.json > anterior.json || true
+          python3 scripts/promos.py salida/promos.json anterior.json
+      - name: Publicar en la rama datos
+        # Un solo commit que se reemplaza: así el historial no crece con cada actualización.
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          archivo=$(git hash-object -w salida/promos.json)
+          arbol=$(printf '100644 blob %s\tpromos.json\n' "$archivo" | git mktree)
+          git push -qf origin "$(git commit-tree "$arbol" -m Promociones):refs/heads/datos"

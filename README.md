@@ -29,6 +29,8 @@ Gratis, sin cuentas y también sin internet.
 
 - **Itinerario:** planilla de días por horas, o lista. Títulos que cruzan varios días, colores, enlaces y notas.
 - **Ofertas:** busca hoteles, paseos, restaurantes y vuelos en Tripadvisor, Booking, Google y otros con tu destino ya puesto. Guarda los precios que encuentres, compáralos y pásalos al itinerario.
+- **Promociones del día:** títulos y enlaces de los RSS de sitios de ofertas, primero los de tu destino.
+- **Guía:** qué ver, dónde comer y cómo moverse, con los textos de Wikivoyage.
 - **Presupuesto:** costo estimado y real de cada actividad, gastos sueltos, qué está pagado y cuánto queda, en varias monedas.
 - **Notas y Llevo:** reservas, teléfonos e ideas, y qué va en cada bolso, para marcar al armar la valija.
 - **Documentos:** pasajes, reservas y seguro a mano, guardados solo en el dispositivo.
@@ -74,6 +76,8 @@ Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importa
 - **Disney Springs:** locales de ThemeParks.wiki y OpenStreetMap, revisados el 1 de enero de 2027.
 - **Notas y Llevo:** se guardan en el navegador, sin contraseña, y van en el archivo exportado.
 - **Ofertas:** los botones abren cada sitio con el destino y, si lo permite, las fechas. Baquiano no recibe precios de esos sitios ni cobra comisión: la comparación usa los precios que cargas tú. Va en el archivo exportado.
+- **Promociones:** una tarea de GitHub (`.github/workflows/promos.yml`) lee cada 6 horas los RSS de [Viajeros Piratas](https://www.viajerospiratas.es), [TravelPirates](https://www.travelpirates.com) y [The Flight Deal](https://www.theflightdeal.com), y guarda título, enlace y fecha en la rama `datos`. Si eres de uno de esos sitios y prefieres no aparecer, abre un *issue* y se quita.
+- **Guía:** textos de [Wikivoyage en español](https://es.wikivoyage.org), con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Al buscar, a Wikivoyage solo se le envía el nombre del destino.
 - **Presupuesto:** el cambio entre monedas lo cargas tú; no se consulta ninguna cotización. Va en el archivo exportado.
 - **Itinerario:** planilla de días por horas para cualquier viaje. Se guarda en el navegador y va en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
