@@ -1,36 +1,67 @@
 <div align="center">
 
-<img src="branding/icon.svg" alt="Ícono de Circuitos Orlando" width="94" />
+<img src="docs/capturas/banner.webp" alt="Baquiano: tu viaje, día por día, en tu dispositivo" width="860" />
 
-# Circuitos Orlando
+<img src="docs/capturas/icono.png" alt="Ícono de Baquiano: pinos, montañas y un sendero" width="94" />
 
-Planificador en español para los parques de Disney World y Universal en Orlando.<br/>
-Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con esperas en vivo.
+# Baquiano
 
-**[Abrir en el navegador](https://ifzappa.github.io/circuitos-orlando/)** · **[Descargar para Windows o Linux](https://github.com/ifzappa/circuitos-orlando/releases/latest)**
+Planificador de viajes en español: itinerario, ofertas, notas, equipaje y documentos.<br/>
+Gratis, sin cuentas y también sin internet.
 
-<img src="docs/captura.png" alt="Mapa de Magic Kingdom con un circuito de cinco actividades" width="860" />
+[![Abrir](https://img.shields.io/badge/abrir-en%20el%20navegador-0f7247?style=flat&logo=googlechrome&logoColor=white)](https://ifzappa.github.io/baquiano/)
+[![PWA](https://img.shields.io/badge/PWA-instalable-0f7247?style=flat&logo=pwa&logoColor=white)](#instalar)
+[![Datos](https://img.shields.io/badge/datos-solo%20en%20tu%20dispositivo-0c3a30?style=flat)](#datos)
+[![Instaladores](https://img.shields.io/badge/instaladores-Windows%20%C2%B7%20Linux-f0a24a?style=flat&logo=github&logoColor=white)](https://github.com/ifzappa/baquiano/releases/latest)
+
+**[Abrir Baquiano](https://ifzappa.github.io/baquiano/)**
+
+<img src="docs/capturas/galeria.webp" alt="Ofertas comparadas, itinerario en lista y en planilla, equipaje, modo oscuro y mapa de un parque" width="860" />
+
+<a href="#apoyar"><b>❤ Apoyar</b></a><br/>
+<sub>Las capturas usan un viaje y precios inventados.</sub>
 
 </div>
 
-Al abrirla pregunta si viajas a Disney o Universal en Orlando. Con *No*, queda como una app para cualquier viaje: itinerario, notas, equipaje, documentos y rutas.
+*Baquiano* es quien conoce el terreno y guía a los demás por el camino.
+
+## Qué hace
+
+- **Itinerario:** planilla de días por horas, o lista. Títulos que cruzan varios días, colores, enlaces y notas.
+- **Ofertas:** busca hoteles, paseos, restaurantes y vuelos en Tripadvisor, Booking, Google y otros con tu destino ya puesto. Guarda los precios que encuentres, compáralos y pásalos al itinerario.
+- **Notas y Llevo:** reservas, teléfonos e ideas, y qué va en cada bolso, para marcar al armar la valija.
+- **Documentos:** pasajes, reservas y seguro a mano, guardados solo en el dispositivo.
+- **Rutas:** tus enlaces de Google Maps, Apple Maps y Waze.
+- **¿Vas a Disney o Universal en Orlando?** Se suman los mapas de los parques, esperas en vivo, circuitos a pie, avisos de cierres y clima, y a qué hora salir del hotel.
+
+## Cómo se usa
+
+<p align="center"><img src="docs/capturas/uso.webp" alt="Tres pasos: crear el viaje, buscar con las fechas y comparar" width="860" /></p>
+
+1. **Crea tu viaje** en *Itinerario*, con sus fechas. Toca un hueco de la planilla para agregar una actividad.
+2. **Busca** en *Ofertas*: el destino y las fechas salen de tu viaje.
+3. **Compara:** guarda cada precio. La app los ordena y marca el más barato. Con *Al itinerario*, queda en tu viaje.
+
+Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importar*.
 
 ## Instalar
 
-**En el celular:** abre la [página](https://ifzappa.github.io/circuitos-orlando/) y toca ⋯ → *Instalar*. En iPhone: Safari → Compartir → *Agregar a inicio*. Después se abre también sin internet, con los últimos datos guardados.
+**En el celular:** abre la [página](https://ifzappa.github.io/baquiano/) y toca ⋯ → *Instalar*. En iPhone: Safari → Compartir → *Agregar a inicio*. Después se abre también sin internet, con los últimos datos guardados.
+
+**En la computadora:** ábrela en el navegador o usa los [instaladores](https://github.com/ifzappa/baquiano/releases/latest).
 
 | Sistema | Archivo | Cómo se instala |
 |---|---|---|
-| Windows 10 / 11 (64 bits) | `circuitos-orlando-VERSION-windows-x64.exe` | Doble clic |
-| Ubuntu, Omarchy / Arch y similares | `circuitos-orlando-VERSION-linux-x64.sh` | `bash circuitos-orlando-VERSION-linux-x64.sh` |
+| Windows 10 / 11 (64 bits) | `…-windows-x64.exe` | Doble clic |
+| Ubuntu, Omarchy / Arch y similares | `…-linux-x64.sh` | `bash` y el nombre del archivo |
 
 - Se abre en una ventana propia de Edge, Chrome o Chromium. Si no hay ninguno, usa el navegador predeterminado.
 - Si Windows muestra «Windows protegió su PC», es porque el instalador no está firmado: *Más información → Ejecutar de todas formas*.
-- Para desinstalar: *Aplicaciones instaladas* en Windows, o `circuitos-orlando desinstalar` en Linux.
+- Para desinstalar: *Aplicaciones instaladas* en Windows, o `baquiano desinstalar` en Linux.
 
 ## Datos
 
-- Tus circuitos se guardan solo en tu navegador. La versión web y la instalada no los comparten. Para pasarlos de un lado a otro: ⋯ → *Exportar* e *Importar*.
+- Tus datos se guardan solo en tu navegador: no hay cuentas ni servidor propio. La versión web y la instalada no los comparten. Para pasarlos de un lado a otro: ⋯ → *Exportar* e *Importar*.
 - **Documentos de viaje:** las fotos y los PDF se guardan solo en el dispositivo (IndexedDB), sin cifrar y sin enviarse a ningún servidor. No van en el archivo exportado.
 - Las esperas en vivo y los horarios de los parques vienen de [ThemeParks.wiki](https://themeparks.wiki) y necesitan internet. Sin conexión se ven los últimos datos guardados en la app.
 - **Avisos:** los cierres tempranos salen de los horarios publicados y el clima, del [Servicio Meteorológico de EE. UU.](https://www.weather.gov). Las obras y el teleférico son una lista escrita a mano (`CIERRES` en `index.html`, con su fecha de revisión en `REV`).
@@ -41,15 +72,24 @@ Al abrirla pregunta si viajas a Disney o Universal en Orlando. Con *No*, queda c
 - **Riesgo de no llegar (Mi circuito):** es una estimación. Parte de la espera promedio de cada juego en 2026 y del nivel de gente por mes y día de la semana, de [Queue-Times.com](https://queue-times.com); suma la caminata, la duración aproximada y la pausa para comer. Si el día es hoy, usa las esperas en vivo. Amarillo: no llegan si hay un 35 % más de fila.
 - **Disney Springs:** locales de ThemeParks.wiki y OpenStreetMap, revisados el 1 de enero de 2027.
 - **Notas y Llevo:** se guardan en el navegador, sin contraseña, y van en el archivo exportado.
+- **Ofertas:** los botones abren cada sitio con el destino y, si lo permite, las fechas. Baquiano no recibe precios de esos sitios ni cobra comisión: la comparación usa los precios que cargas tú. Va en el archivo exportado.
 - **Itinerario:** planilla de días por horas para cualquier viaje. Se guarda en el navegador y va en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
 ## Apoyar
 
-[Cafecito](https://cafecito.app/iezappa) (Argentina) · [Patreon](https://www.patreon.com/cw/iezappa) (resto del mundo)
+Baquiano es gratis y sin publicidad. Si te sirvió para el viaje, puedes invitarme un café:
 
-Proyecto personal, sin relación con Disney ni Universal.
+<p align="center">
+  <a href="https://cafecito.app/iezappa"><img alt="Invitame un café en Cafecito" src="https://img.shields.io/badge/Cafecito-Invitame%20un%20caf%C3%A9-6F4E37?style=for-the-badge&logo=buymeacoffee&logoColor=white" height="42" /></a>
+  &nbsp;
+  <a href="https://www.patreon.com/cw/iezappa"><img alt="Apoyar en Patreon" src="https://img.shields.io/badge/Patreon-Apoyar-F96854?style=for-the-badge&logo=patreon&logoColor=white" height="42" /></a>
+</p>
+
+<p align="center"><sub>Cafecito para Argentina · Patreon para el resto del mundo</sub></p>
+
+Proyecto personal, sin relación con Disney, Universal, Tripadvisor ni los demás sitios enlazados.
 
 ## Armar los instaladores
 

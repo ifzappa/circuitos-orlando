@@ -1,17 +1,17 @@
-; Circuitos Orlando.exe: abre la página instalada en una ventana propia de Edge o Chrome; si no están, en el navegador predeterminado.
+; Baquiano.exe: abre la página instalada en una ventana propia de Edge o Chrome; si no están, en el navegador predeterminado.
 Unicode true
 !include LogicLib.nsh
 !include WordFunc.nsh
-Name "Circuitos Orlando"
+Name "Baquiano"
 OutFile "${SALIDA}"
 Icon "${ICONO}"
 RequestExecutionLevel user
 SilentInstall silent
 VIProductVersion "${VERSION}.0"
-VIAddVersionKey "ProductName" "Circuitos Orlando"
-VIAddVersionKey "FileDescription" "Circuitos Orlando"
+VIAddVersionKey "ProductName" "Baquiano"
+VIAddVersionKey "FileDescription" "Baquiano"
 VIAddVersionKey "FileVersion" "${VERSION}"
-VIAddVersionKey "LegalCopyright" "Circuitos Orlando"
+VIAddVersionKey "LegalCopyright" "Baquiano"
 
 !macro BUSCAR RAIZ EXE
   ${If} $0 == ""

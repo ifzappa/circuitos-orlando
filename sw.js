@@ -1,6 +1,6 @@
 // Permite abrir la app sin internet. La página se pide primero a la red, así las novedades llegan solas.
 // Otras apps comparten este mismo dominio: solo se tocan las memorias que empiezan con PRE.
-const PRE = 'circuitos-orlando-', APP = PRE + 'app-1', FOTOS = PRE + 'fotos-1', LETRAS = PRE + 'letras-1';
+const PRE = 'baquiano-', APP = PRE + 'app-1', FOTOS = PRE + 'fotos-1', LETRAS = PRE + 'letras-1';
 const BASE = ['./', 'manifest.webmanifest', 'pwa/icon-192.png', 'pwa/icon-512.png'];
 
 self.addEventListener('install', e => e.waitUntil(

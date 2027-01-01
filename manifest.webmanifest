@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Circuitos Orlando",
-  "short_name": "Circuitos",
-  "description": "Planificador en español para los parques de Disney World y Universal en Orlando.",
+  "name": "Baquiano",
+  "short_name": "Baquiano",
+  "description": "Planificador de viajes: itinerario, ofertas, notas, equipaje y documentos.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f3fa",
-  "theme_color": "#4a4fc4",
+  "theme_color": "#1f5f4a",
   "icons": [
     { "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "pwa/icon-512.png", "sizes": "512x512", "type": "image/png" },
