@@ -81,6 +81,7 @@ Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importa
 - **Presupuesto:** el cambio entre monedas lo cargas tú; no se consulta ninguna cotización. Va en el archivo exportado.
 - **Itinerario:** planilla de días por horas para cualquier viaje. Se guarda en el navegador y va en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
+- Tipografías [Baloo 2](https://github.com/EkType/Baloo2) y [Nunito Sans](https://github.com/googlefonts/NunitoSans), incluidas en la app con licencia [OFL](fonts/).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
 ## Apoyar

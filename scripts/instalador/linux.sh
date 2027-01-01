@@ -19,7 +19,7 @@ fi
 
 echo "Instalando Baquiano…"
 mkdir -p "$programa" "$bin" "$share/applications" "$iconos"
-rm -rf "$programa/img"
+rm -rf "$programa/img" "$programa/fonts"
 linea="$(awk '/^__PAQUETE__$/ { print NR + 1; exit }' "$0")"
 tail -n "+$linea" "$0" | tar -xz -C "$programa"
 cp "$programa/icon-512.png" "$iconos/baquiano.png"
@@ -31,7 +31,7 @@ $marca
 set -euo pipefail
 programa="$programa"
 if [ "\${1:-abrir}" = "desinstalar" ]; then
-  rm -rf "\$programa/img"
+  rm -rf "\$programa/img" "\$programa/fonts"
   rm -f "\$programa/index.html" "\$programa/icon-512.png" "$share/applications/baquiano.desktop" "$iconos/baquiano.png" "$bin/baquiano"
   rmdir "\$programa" 2>/dev/null || true
   echo "Baquiano desinstalado."
