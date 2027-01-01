@@ -13,6 +13,8 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 
 </div>
 
+Al abrirla pregunta si viajas a Disney o Universal en Orlando. Con *No*, queda como una app para cualquier viaje: itinerario, notas, equipaje, documentos y rutas.
+
 ## Instalar
 
 **En el celular:** abre la [página](https://ifzappa.github.io/circuitos-orlando/) y toca ⋯ → *Instalar*. En iPhone: Safari → Compartir → *Agregar a inicio*. Después se abre también sin internet, con los últimos datos guardados.
