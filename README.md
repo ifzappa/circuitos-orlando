@@ -38,6 +38,7 @@ Elige actividades, míralas en el mapa y ordénalas en un circuito a pie, con es
 - **Rutas:** solo se guardan enlaces de Google Maps, Apple Maps y Waze. Sí van en el archivo exportado.
 - **Riesgo de no llegar (Mi circuito):** es una estimación. Parte de la espera promedio de cada juego en 2026 y del nivel de gente por mes y día de la semana, de [Queue-Times.com](https://queue-times.com); suma la caminata, la duración aproximada y la pausa para comer. Si el día es hoy, usa las esperas en vivo. Amarillo: no llegan si hay un 35 % más de fila.
 - **Disney Springs:** locales de ThemeParks.wiki y OpenStreetMap, revisados el 1 de enero de 2027.
+- **Notas y Llevo:** se guardan en el navegador, sin contraseña, y van en el archivo exportado.
 - **Itinerario:** planilla de días por horas para cualquier viaje. Se guarda en el navegador y va en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
 - Mapas: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright).
