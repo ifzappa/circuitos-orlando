@@ -29,6 +29,7 @@ Gratis, sin cuentas y también sin internet.
 
 - **Itinerario:** planilla de días por horas, o lista. Títulos que cruzan varios días, colores, enlaces y notas.
 - **Ofertas:** busca hoteles, paseos, restaurantes y vuelos en Tripadvisor, Booking, Google y otros con tu destino ya puesto. Guarda los precios que encuentres, compáralos y pásalos al itinerario.
+- **Inicio con ideas:** consejos y destinos frecuentes, con cuándo ir y cuántos días.
 - **Promociones del día:** títulos y enlaces de los RSS de sitios de ofertas, primero los de tu destino.
 - **Guía:** qué ver, dónde comer y cómo moverse, con los textos de Wikivoyage.
 - **Presupuesto:** costo estimado y real de cada actividad, gastos sueltos, qué está pagado y cuánto queda, en varias monedas.

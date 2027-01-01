@@ -298,3 +298,18 @@ Fotos ilustrativas recortadas y reducidas. Algunas muestran al personaje o la at
 | Puka Uli Lagoon | elisfkc from Orlando, FL, United States | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [ver](https://commons.wikimedia.org/wiki/File:Volcano_Bay_%2837170127331%29.jpg) |
 | Tot Tiki Reef | Jeremy Thompson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [ver](https://commons.wikimedia.org/wiki/File:Tot_Tiki_Reef,_Volcano_Bay_%2855138745846%29.jpg) |
 | Runamukka Reef | Jeremy Thompson | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [ver](https://commons.wikimedia.org/wiki/File:Runamukka_Reef,_Volcano_Bay_%2855138745656%29.jpg) |
+
+## Destinos del inicio
+
+| Destino | Autor | Licencia | Original |
+|---|---|---|---|
+| Bariloche | Fernando | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [ver](https://commons.wikimedia.org/wiki/File:Llao_Llao_Peninsula.jpg) |
+| Cataratas del Iguazú | Acediscovery | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [ver](https://commons.wikimedia.org/wiki/File:Iguazu-Falls-January-2013.jpg) |
+| Mar del Plata | Ezarate | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [ver](https://commons.wikimedia.org/wiki/File:PlayadePiedraantesdeVarese-dic2015.jpg) |
+| Río de Janeiro | Kael Consorte Alves Tenório | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [ver](https://commons.wikimedia.org/wiki/File:2017_fotos_Kael_380.jpg) |
+| El Calafate | Jorge Láscar from Australia | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [ver](https://commons.wikimedia.org/wiki/File:%22Grandeur%22_-_The_Perito_Moreno_Glacier_(Argentina)_(8095666402).jpg) |
+| Mendoza | MendozaGuide | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [ver](https://commons.wikimedia.org/wiki/File:Cycling_between_vineyard_rows,_Maipu,_Mendoza.jpg) |
+| Punta Cana | NoonIcarus | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [ver](https://commons.wikimedia.org/wiki/File:Punta_Cana_Beach_01.jpg) |
+| Salta y Jujuy | Augusto Sarita | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [ver](https://commons.wikimedia.org/wiki/File:Cerro_de_los_siete_colores.jpg) |
+| Miami | Radomianin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [ver](https://commons.wikimedia.org/wiki/File:Lifeguard_stand,_Miami_Beach.jpg) |
+| Ushuaia | W. Bulach | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [ver](https://commons.wikimedia.org/wiki/File:.00_2500_Ushuaia_-_Argentinien.jpg) |
