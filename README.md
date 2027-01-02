@@ -46,7 +46,7 @@ Gratis, sin cuentas y también sin internet.
 2. **Busca** en *Ofertas*: el destino y las fechas salen de tu viaje.
 3. **Compara:** guarda cada precio. La app los ordena y marca el más barato. Con *Al itinerario*, queda en tu viaje.
 
-Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importar*.
+Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importar*. Antes de importar se ve qué se agrega, qué cambió y qué se perdería; el mismo viaje se combina sin repetir gastos y se puede deshacer.
 
 ## Instalar
 
