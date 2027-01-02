@@ -31,6 +31,7 @@ Gratis, sin cuentas y también sin internet.
 - **Itinerario:** planilla de días por horas, o lista. Títulos que cruzan varios días, colores, enlaces y notas.
 - **Gastos por persona:** quién pagó, para quién es y cuánto hay que devolver.
 - **Copia de seguridad:** sola en una carpeta, con Chrome o Edge en la computadora; en el teléfono, con recordatorio.
+- **Aeropuertos:** salas VIP, traslados y esperas habituales en Ezeiza, Aeroparque, Miami y Orlando, y a qué hora salir para el vuelo. Esperas de migraciones calculadas con los datos públicos de la [aduana de EE. UU.](https://awt.cbp.gov/).
 - **Fondo de emergencia:** plata aparte del presupuesto, que solo baja con los gastos que marques.
 - **Pagos en partes y tarjetas:** señas, cuotas, forma de pago de cada gasto y cuánto vence en cada resumen.
 - **Itinerario en PDF:** para imprimir o enviar, con o sin notas y costos. Se arma en el dispositivo.
