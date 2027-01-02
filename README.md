@@ -58,11 +58,11 @@ Gratis, sin cuentas y también sin internet.
 2. **Busca** en *Ofertas*: el destino y las fechas salen de tu viaje.
 3. **Compara:** guarda cada precio. La app los ordena y marca el más barato. Con *Al itinerario*, queda en tu viaje.
 
-Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importar*. Antes de importar se ve qué se agrega, qué cambió y qué se perdería; el mismo viaje se combina sin repetir gastos y se puede deshacer.
+Para pasar todo a otro dispositivo u otra persona: *Ajustes* → *Exportar* e *Importar*. Antes de importar se ve qué se agrega, qué cambió y qué se perdería; el mismo viaje se combina sin repetir gastos y se puede deshacer.
 
 ## Instalar
 
-**En el celular:** abre la [página](https://ifzappa.github.io/baquiano/) y toca ⋯ → *Instalar*. En iPhone: Safari → Compartir → *Agregar a inicio*. Después se abre también sin internet, con los últimos datos guardados.
+**En el celular:** abre la [página](https://ifzappa.github.io/baquiano/) y toca *Ajustes* → *Instalar*. En iPhone: Safari → Compartir → *Agregar a inicio*. Después se abre también sin internet, con los últimos datos guardados.
 
 **En la computadora:** ábrela en el navegador o usa los [instaladores](https://github.com/ifzappa/baquiano/releases/latest).
 
@@ -77,7 +77,7 @@ Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importa
 
 ## Datos
 
-- Tus datos se guardan solo en tu navegador: no hay cuentas ni servidor propio. La versión web y la instalada no los comparten. Para pasarlos de un lado a otro: ⋯ → *Exportar* e *Importar*.
+- Tus datos se guardan solo en tu navegador: no hay cuentas ni servidor propio. La versión web y la instalada no los comparten. Para pasarlos de un lado a otro: *Ajustes* → *Exportar* e *Importar*.
 - **Documentos de viaje:** las fotos y los PDF se guardan solo en el dispositivo (IndexedDB), sin cifrar y sin enviarse a ningún servidor. No van en el archivo exportado.
 - Las esperas en vivo y los horarios de los parques vienen de [ThemeParks.wiki](https://themeparks.wiki) y necesitan internet. Sin conexión se ven los últimos datos guardados en la app.
 - **Avisos:** los cierres tempranos salen de los horarios publicados y el clima, del [Servicio Meteorológico de EE. UU.](https://www.weather.gov). Las obras y el teleférico son una lista escrita a mano (`CIERRES` en `index.html`, con su fecha de revisión en `REV`).
