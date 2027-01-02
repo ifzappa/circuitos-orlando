@@ -33,6 +33,7 @@ Gratis, sin cuentas y también sin internet.
 - **Inicio con ideas:** consejos y destinos frecuentes, con cuándo ir y cuántos días.
 - **Promociones del día:** títulos y enlaces de los RSS de sitios de ofertas, primero los de tu destino.
 - **Guía:** qué ver, dónde comer y cómo moverse, con los textos de Wikivoyage.
+- **Límites por rubro:** cuánto quieren gastar en comida, compras o rubros propios, y cuánto queda en cada uno.
 - **Presupuesto:** costo estimado y real de cada actividad, gastos sueltos, qué está pagado y cuánto queda, en varias monedas.
 - **Notas y Llevo:** reservas, teléfonos e ideas, y qué va en cada bolso, para marcar al armar la valija.
 - **Documentos:** pasajes, reservas y seguro a mano, guardados solo en el dispositivo.
