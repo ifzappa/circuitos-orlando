@@ -52,6 +52,8 @@ Gratis, sin cuentas y también sin internet.
 
 ## Cómo se usa
 
+La primera vez, un recorrido corto muestra qué hace cada sección. Se repite desde *Ajustes* → *Ver el recorrido*.
+
 <p align="center"><img src="docs/capturas/uso.webp" alt="Tres pasos: crear el viaje, buscar con las fechas y comparar" width="860" /></p>
 
 1. **Crea tu viaje** en *Itinerario*, con sus fechas. Toca un hueco de la planilla para agregar una actividad.
