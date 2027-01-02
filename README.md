@@ -36,6 +36,7 @@ Gratis, sin cuentas y también sin internet.
 - **Pagos en partes y tarjetas:** señas, cuotas, forma de pago de cada gasto y cuánto vence en cada resumen.
 - **Enviar un viaje:** un archivo con ese solo viaje, para abrirlo en otro Baquiano, con o sin notas, costos y pendientes. Si se envía de nuevo, actualiza el mismo viaje.
 - **Para agencias de viajes:** nombre, logo y contacto en los viajes que envían a sus clientes, con la opción de no mostrar Ofertas.
+- **Revisar con IA:** busca días muy cargados, cruces y reservas sin confirmar, con [Groq](https://groq.com) y tu propia clave gratuita, o copiando la consulta a otra IA.
 - **Itinerario en PDF:** para imprimir o enviar, con o sin notas y costos. Se arma en el dispositivo.
 - **Pendientes:** tareas, documentos que vencen y reservas sin confirmar, por urgencia. Las fechas se pasan al calendario del teléfono.
 - **Ofertas:** busca hoteles, paseos, restaurantes y vuelos en Tripadvisor, Booking, Google y otros con tu destino ya puesto. Guarda los precios que encuentres, compáralos y pásalos al itinerario.
@@ -90,6 +91,7 @@ Para pasar todo a otro dispositivo u otra persona: ⋯ → *Exportar* e *Importa
 - **Ofertas:** los botones abren cada sitio con el destino y, si lo permite, las fechas. Baquiano no recibe precios de esos sitios ni cobra comisión: la comparación usa los precios que cargas tú. Va en el archivo exportado.
 - **Promociones:** una tarea de GitHub (`.github/workflows/promos.yml`) lee cada 6 horas los RSS de [Viajeros Piratas](https://www.viajerospiratas.es), [TravelPirates](https://www.travelpirates.com) y [The Flight Deal](https://www.theflightdeal.com), y guarda título, enlace y fecha en la rama `datos`. Si eres de uno de esos sitios y prefieres no aparecer, abre un *issue* y se quita.
 - **Guía:** textos de [Wikivoyage en español](https://es.wikivoyage.org), con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Al buscar, a Wikivoyage solo se le envía el nombre del destino.
+- **Revisar con IA:** solo si lo pides, envía a Groq (EE. UU.) los días, horarios y nombres de las actividades, y lo que aclares. No envía notas, gastos, personas, enlaces ni documentos. La clave queda en el dispositivo y no va en el archivo exportado.
 - **Presupuesto:** el cambio entre monedas lo cargas tú; no se consulta ninguna cotización. Va en el archivo exportado.
 - **Itinerario:** planilla de días por horas para cualquier viaje. Se guarda en el navegador y va en el archivo exportado.
 - Fotos ilustrativas con licencia libre, casi todas de Wikimedia Commons: [autores y licencias](img/CREDITOS.md).
