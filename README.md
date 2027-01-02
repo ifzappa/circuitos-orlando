@@ -29,6 +29,8 @@ Gratis, sin cuentas y también sin internet.
 
 - **Hoy:** durante el viaje la app abre con lo que sigue, a qué hora salir, el resto del día y cómo volver al hotel de esa noche. Funciona sin internet.
 - **Itinerario:** planilla de días por horas, o lista. Títulos que cruzan varios días, colores, enlaces y notas.
+- **Gastos por persona:** quién pagó, para quién es y cuánto hay que devolver.
+- **Itinerario en PDF:** para imprimir o enviar, con o sin notas y costos. Se arma en el dispositivo.
 - **Pendientes:** tareas, documentos que vencen y reservas sin confirmar, por urgencia. Las fechas se pasan al calendario del teléfono.
 - **Ofertas:** busca hoteles, paseos, restaurantes y vuelos en Tripadvisor, Booking, Google y otros con tu destino ya puesto. Guarda los precios que encuentres, compáralos y pásalos al itinerario.
 - **Inicio con ideas:** consejos y destinos frecuentes, con cuándo ir y cuántos días.
