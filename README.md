@@ -31,6 +31,7 @@ Gratis, sin cuentas y también sin internet.
 - **Itinerario:** planilla de días por horas, o lista. Títulos que cruzan varios días, colores, enlaces y notas.
 - **Gastos por persona:** quién pagó, para quién es y cuánto hay que devolver.
 - **Copia de seguridad:** sola en una carpeta, con Chrome o Edge en la computadora; en el teléfono, con recordatorio.
+- **Fondo de emergencia:** plata aparte del presupuesto, que solo baja con los gastos que marques.
 - **Pagos en partes y tarjetas:** señas, cuotas, forma de pago de cada gasto y cuánto vence en cada resumen.
 - **Itinerario en PDF:** para imprimir o enviar, con o sin notas y costos. Se arma en el dispositivo.
 - **Pendientes:** tareas, documentos que vencen y reservas sin confirmar, por urgencia. Las fechas se pasan al calendario del teléfono.
