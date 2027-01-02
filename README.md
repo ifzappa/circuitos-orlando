@@ -35,6 +35,7 @@ Gratis, sin cuentas y también sin internet.
 - **Fondo de emergencia:** plata aparte del presupuesto, que solo baja con los gastos que marques.
 - **Pagos en partes y tarjetas:** señas, cuotas, forma de pago de cada gasto y cuánto vence en cada resumen.
 - **Enviar un viaje:** un archivo con ese solo viaje, para abrirlo en otro Baquiano, con o sin notas, costos y pendientes. Si se envía de nuevo, actualiza el mismo viaje.
+- **Para agencias de viajes:** nombre, logo y contacto en los viajes que envían a sus clientes, con la opción de no mostrar Ofertas.
 - **Itinerario en PDF:** para imprimir o enviar, con o sin notas y costos. Se arma en el dispositivo.
 - **Pendientes:** tareas, documentos que vencen y reservas sin confirmar, por urgencia. Las fechas se pasan al calendario del teléfono.
 - **Ofertas:** busca hoteles, paseos, restaurantes y vuelos en Tripadvisor, Booking, Google y otros con tu destino ya puesto. Guarda los precios que encuentres, compáralos y pásalos al itinerario.
